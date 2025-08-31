@@ -1,0 +1,10 @@
+services:
+  device-stats:
+    build: .
+    network_mode: host
+    restart: unless-stopped
+    environment:
+      - NODE_ENV=production
+      - PORT=5173
+    # The app will bind directly to host ports
+    # This allows the container to access host system information
